@@ -1,3 +1,9 @@
+## Ссылки
+
+* [SonarQube](https://www.sonarsource.com/products/sonarcloud/)
+
+## Инструкция
+
 При миграции SonarQube нужно выполнить следующие действия
 
 1. Зарегистрироваться через Github в [SonarQube](https://sonarcloud.io/), добавить туда репозиторий.
